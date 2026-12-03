@@ -1,70 +1,112 @@
-> [!WARNING]
-> My contribution activity may appear incomplete due to a recent account updates.
+<div align="center">
 
-###
-
-<h1 align="left">Hi, there!. I'm Javi 👋</h1>
-
-###
-
-<h4 align="left">A Frontend Developer and a Software Architect in training.</h4>
-
-###
-
-<p align="left">As a Frontend Developer and Release Coordinator with 3 years of experience, I focus on creating products that address real challenges. My drive for innovation fueled the creation of Phythread, a hardware and software solution for physical rehabilitation. Through this project, I gained hands-on experience in applying AI and validating MVPs for SaaS products.</p>
-
-###
-
-<h2 align="left">🚀 My stack</h2>
-
-###
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=html" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=css" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ts" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=astro" height="40" alt="astro logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=jest" height="40" alt="jest logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=postgres" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=firebase" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=supabase" height="40" alt="supabase logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=prisma" height="40" alt="prisma logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vite" height="40" alt="vite logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/storybook/storybook-original.svg" height="40" alt="storybook logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=cloudflare" height="40" alt="cloudflare logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=gcp" height="40" alt="googlecloud logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=figma" height="40" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=linux" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=md" height="40" alt="markdown logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=powershell" height="40" alt="powershell logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=bash" height="40" alt="bash logo"  />
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · jvsmc</sub></p>
+<h1>Javier Martínez</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>React Specialist | Frontend Developer | Web Developer | TypeScript · JavaScript · Node.js · CI/CD · Vibe Coding Cleanup</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Guadalajara, Jalisco · Building at TCS</sub></p>
+<p><a href="https://github.com/jvsmc">GitHub</a> &nbsp;·&nbsp; <a href="https://jvohub.com">Website</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/95830269?u=4bf2cb8829726806c0e93bb553ef73f5df577a1b&amp;v=4" width="180" alt="Javier Martínez GitHub avatar" />
+</td>
+</tr>
+</table>
 </div>
 
-###
+<h2>What teams can evaluate quickly</h2>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · TypeScript · JavaScript · CSS</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>6 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>855 contributions · 129 active days</p></td>
+</tr>
+</table>
+
+<p><sub>React Specialist | Frontend Developer | Web Developer | TypeScript · JavaScript · Node.js · CI/CD · Vibe Coding Cleanup</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>6</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>855</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>2</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
+
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=jvsmc"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=jvsmc&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F95830269%3Fu%3D4bf2cb8829726806c0e93bb553ef73f5df577a1b%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=jvsmc&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F95830269%3Fu%3D4bf2cb8829726806c0e93bb553ef73f5df577a1b%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Javier Martínez GitHub proof metrics" />
+</picture></a>
+</p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=jvsmc&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F95830269%3Fu%3D4bf2cb8829726806c0e93bb553ef73f5df577a1b%26v%3D4&repos=jvsmc%2Fphythread&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=jvsmc&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F95830269%3Fu%3D4bf2cb8829726806c0e93bb553ef73f5df577a1b%26v%3D4&repos=jvsmc%2Fphythread&v=recruiter-projects-1&mode=dark" width="100%" alt="Javier Martínez selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/JVSMC/phythread">phythread</a></h3>
+<p>A selected public project.</p>
+<p><sub>TypeScript · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/JVSMC/phythread">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=jvsmc&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F95830269%3Fu%3D4bf2cb8829726806c0e93bb553ef73f5df577a1b%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=jvsmc&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F95830269%3Fu%3D4bf2cb8829726806c0e93bb553ef73f5df577a1b%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Javier Martínez technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>TypeScript</strong><br /><sub>76% of public code</sub></td>
+<td width="25%" align="center"><strong>JavaScript</strong><br /><sub>15% of public code</sub></td>
+<td width="25%" align="center"><strong>CSS</strong><br /><sub>8% of public code</sub></td>
+<td width="25%" align="center"><strong>HTML</strong><br /><sub>1% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=jvsmc&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F95830269%3Fu%3D4bf2cb8829726806c0e93bb553ef73f5df577a1b%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=jvsmc&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F95830269%3Fu%3D4bf2cb8829726806c0e93bb553ef73f5df577a1b%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Javier Martínez contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/jvsmc">GitHub</a><br /><a href="https://jvohub.com">Website</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Javier Martínez · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=jvsmc">GitSkins</a></sub></p>
