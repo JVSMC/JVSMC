@@ -11,9 +11,6 @@
 <p><sub>Based in Guadalajara, Jalisco · Building at TCS</sub></p>
 <p><a href="https://github.com/jvsmc">GitHub</a> &nbsp;·&nbsp; <a href="https://jvohub.com">Website</a></p>
 </td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/95830269?u=4bf2cb8829726806c0e93bb553ef73f5df577a1b&amp;v=4" width="180" alt="Javier Martínez GitHub avatar" />
-</td>
 </tr>
 </table>
 </div>
